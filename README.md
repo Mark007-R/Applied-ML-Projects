@@ -1,4 +1,4 @@
-# 🚀 Machine Learning Projects Overview
+# Applied-ML-Projects
 
 This repository contains multiple ML projects demonstrating common techniques and workflows applied to various datasets. Below is a summary of the main terms and methods used in each project’s modeling pipeline.
 
