@@ -45,7 +45,7 @@ This repository contains multiple ML projects demonstrating common techniques an
 
 ---
 
-## 5. NYC Taxi Trip Duration Prediction  
+## 5. Taxi Trip Price Prediction  
 - Data Cleaning (Removing Invalid Rows, Missing Value Handling)  
 - Feature Engineering (Trip Distance, Time Features, Location Encoding)  
 - Regression Problem  
