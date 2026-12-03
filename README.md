@@ -121,7 +121,7 @@ Each folder has its own README with more detail.
 git clone https://github.com/Mark007-R/Applied-ML-Projects.git
 cd Applied-ML-Projects
 python -m venv .venv
-# Windows: .venv\Scriptsctivate    macOS/Linux: source .venv/bin/activate
+# Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
