@@ -1,0 +1,10 @@
+# Shared dependencies for every project folder
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+xgboost
+imbalanced-learn   # Gamma_Hadron_Predictor (imblearn)
+openpyxl           # Business_Predictor reads Coffee_shop_data.xlsx
+jupyter
