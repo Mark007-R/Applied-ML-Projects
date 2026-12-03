@@ -78,6 +78,15 @@ This repository contains multiple ML projects demonstrating common techniques an
 - Model Evaluation (Accuracy, F1 Score, Cross-Validation)
 ---
 
+## 8. K-Means Clustering with Silhouette Analysis
+- Synthetic Data (make_blobs, 4 centers)
+- Unsupervised Learning (Clustering)
+- K-Means (k-means++ initialization)
+- Elbow Method (WCSS for k = 2-10)
+- Silhouette Score and Silhouette Plots per k
+
+---
+
 ## Common Concepts Across Projects  
 - Data Cleaning & Preprocessing  
 - Missing Value Imputation (Simple, KNN, Mode)  
@@ -86,6 +95,44 @@ This repository contains multiple ML projects demonstrating common techniques an
 - Ensemble Models (Random Forest, XGBoost)  
 - Model Evaluation Metrics (Accuracy for Classification, MAE for Regression)  
 - Cross-Validation  
+
+---
+
+## 📁 Where Each Project Lives
+
+| # | Project | Folder / file |
+|---|---|---|
+| 1 | Titanic Survival | `Titanic_Survived_Prediction/titanic_pred.py`, `titanic_pred_w_pipelines.py` |
+| 2 | Iris Classification | `Flower_Predictor/Iris_pred.py`, `Iris_pred2.ipynb` |
+| 3 | Bag Price | `Bag_Price_Predictor/bag_price_predictor.py` |
+| 4 | Gamma vs Hadron | `Gamma_Hadron_Predictor/gamma_hadron_predictor.ipynb` |
+| 5 | Taxi Trip Price | `Taxi_Price_Predictor/taxi_price _predictor.ipynb` |
+| 6 | Latte Price | `Business_Predictor/business_pred.ipynb` |
+| 7 | Breast Cancer | `Breast_Cancer_Predictor/breast_cancer_pred.ipynb` |
+| 8 | K-Means Clustering | `cluster.ipynb` |
+
+Each folder has its own README with more detail.
+
+---
+
+## ⚙️ Setup
+
+```bash
+git clone https://github.com/Mark007-R/Applied-ML-Projects.git
+cd Applied-ML-Projects
+python -m venv .venv
+# Windows: .venv\Scriptsctivate    macOS/Linux: source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Run scripts and notebooks from inside their own folder so the relative dataset paths resolve, for example:
+
+```bash
+cd Titanic_Survived_Prediction
+python titanic_pred_w_pipelines.py
+```
+
+Notebooks: run `jupyter notebook` and open them from their folder.
 
 ---
 
